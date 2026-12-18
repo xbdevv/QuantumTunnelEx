@@ -1,4 +1,4 @@
-# QuantumTunnel
+# QuantumTunnelEx
 A Xbox One/Series Flash Dumper for SystemOS created in C#.
 
 ### Prerequisites
